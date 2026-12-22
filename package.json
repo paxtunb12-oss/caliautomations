@@ -5,7 +5,7 @@
   "main": "index.js",
   "engines": { "node": ">=22.13.0" },
   "scripts": {
-    "start": "node --env-file=.env index.js",
+    "start": "node --env-file-if-exists=.env index.js",,
     "deploy": "node --env-file=.env deploy-commands.js",
     "test": "node --test test/"
   },
